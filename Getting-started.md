@@ -6,7 +6,7 @@ This exists just in case I bonk my head and forget everything
    * For models that have multiple models, select first before running the cell.   
    * It takes **3-5 minutes** to download the required files.
    * Click on the `gradio.live` link to access the web UI.
-   * For notebooks that have the `ngrok` option, refer [here](#) (WIP links to nowhere yet)
+   * For notebooks that have the `ngrok` option, refer [to this wiki page](https://github.com/NUROISEA/anime-webui-colab/wiki/Using-ngrok).
 
 3. Once done with your sessions, you can stop the cell by clicking the stop button on the left of the cell.
 
