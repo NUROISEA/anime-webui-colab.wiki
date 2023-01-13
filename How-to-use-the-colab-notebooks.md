@@ -1,10 +1,3 @@
-<!---
-<ul><details>
-<summary>Template</summary>
-</details></ul>
---->
-
-# 🤔 How to use
 This exists just in case I bonk my head and forget everything
 
 1. Pick which model to use, and click on "![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)" at the tables [listed here](https://github.com/NUROISEA/anime-webui-colab#-colab).
