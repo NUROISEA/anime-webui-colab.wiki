@@ -2,7 +2,7 @@ This would be the page for the models to have a sample images so it might help y
 
 To save your bandwidth, images would be collapsed and you have to click `Samples` to see. 
 
-**WIP (finding time to generate sample images to all of the current notebooks i have gathered)**
+# **WIP (finding time to generate sample images to all of the current notebooks i have gathered)**
 
 <!-- TEMPLATE!!! LINEBREAKS ARE IMPORTANT!!!!!
 <details>
@@ -18,6 +18,18 @@ prompt here
 -->
 
 # 7th_Layer  [![Open In Colab][colab-icon]][7thl]
+
+<details>
+<summary>Samples</summary>
+
+![](https://picsum.photos/2560/768)
+
+```
+prompt here
+```
+
+</details>
+
 # 8528-diffusion  [![Open In Colab][colab-icon]][8528]  
 # AnyGape Mix  [![Open In Colab][colab-icon]][agmx]  
 # AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]  
