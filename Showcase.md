@@ -8,38 +8,74 @@ To save your bandwidth, images would be collapsed and you have to click `Samples
 <details>
 <summary>Samples</summary>
 
-![](https://picsum.photos/2560/768)
+![](images/file.png)
 
 ```
 prompt here
 ```
-
 </details>
 -->
 
 # 7th_Layer  [![Open In Colab][colab-icon]][7thl]
 
+# 8528-diffusion  [![Open In Colab][colab-icon]][8528]
 <details>
 <summary>Samples</summary>
 
-![](images/test.png)
+![](images/8528.png)
 
 ```
-prompt here
+(ultra-detailed:1.1), high resolution, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (low quality, worst quality:1.4)
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 1953490482, Size: 512x768, Model hash: 9c10aec8, Model: 8528d-final, Batch size: 5, Batch pos: 0, Clip skip: 2
 ```
-
 </details>
 
-# 8528-diffusion  [![Open In Colab][colab-icon]][8528]
 # AnyGape Mix  [![Open In Colab][colab-icon]][agmx]
 # AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]
 # Anything Mix  [![Open In Colab][colab-icon]][amx]
 # Anything V3  [![Open In Colab][colab-icon]][av3]
+<details>
+<summary>Samples</summary>
+
+![](images/anything-v3.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model hash: 14cdebf2, Model: Anything-V3-full-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Anything "V4"  [![Open In Colab][colab-icon]][av4]
 # Baka-Diffusion!  [![Open In Colab][colab-icon]][bd]
+<details>
+<summary>Samples</summary>
+
+![](images/baka-diffusion.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 95739234, Size: 512x768, Model hash: 3e7d1b89, Model: Baka-DiffusionV1(Fp16), Batch size: 5, Batch pos: 0, Clip skip: 2, ENSD: 31337
+```
+</details>
+
 # DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]
 # Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]
 # Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
+<details>
+<summary>Samples</summary>
+
+![](images/eimis-anime-diffusion.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, ((bad hands)), text, error, ((missing fingers)), cropped, jpeg artifacts, worst quality, low quality, signature, watermark, blurry, deformed, extra ears, deformed, disfigured, mutation, censored, ((multiple_girls))
+Steps: 20, Sampler: DPM++ 2S a, CFG scale: 8, Seed: 3134184680, Size: 512x768, Model hash: 4f828a15, Model: EimisAnimeDiffusion_1-0v, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Everything  [![Open In Colab][colab-icon]][evry]
 # Evt_V3  [![Open In Colab][colab-icon]][evt3]
 # Hentai Diffusion 16 - 19  [![Open In Colab][colab-icon]][hd]
