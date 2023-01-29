@@ -1,8 +1,11 @@
 This would be the page for the models to have a sample images so it might help you pick what model you want to use.
 
-To save your bandwidth, images would be collapsed and you have to click `Samples` to see. 
+Click `Samples` to see.
 
-# **WIP (finding time to generate sample images to all of the current notebooks i have gathered)**
+>**This page might take a while to load!!**
+
+# **Work In Progress!**
+I'm trying to complete this, hang tight :)
 
 <!-- TEMPLATE!!! LINEBREAKS ARE IMPORTANT!!!!!
 <details>
