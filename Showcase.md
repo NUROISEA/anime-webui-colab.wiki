@@ -22,7 +22,7 @@ prompt here
 <details>
 <summary>Samples</summary>
 
-![](https://picsum.photos/2560/768)
+![](images/test.png)
 
 ```
 prompt here
@@ -30,32 +30,32 @@ prompt here
 
 </details>
 
-# 8528-diffusion  [![Open In Colab][colab-icon]][8528]  
-# AnyGape Mix  [![Open In Colab][colab-icon]][agmx]  
-# AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]  
-# Anything Mix  [![Open In Colab][colab-icon]][amx]  
+# 8528-diffusion  [![Open In Colab][colab-icon]][8528]
+# AnyGape Mix  [![Open In Colab][colab-icon]][agmx]
+# AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]
+# Anything Mix  [![Open In Colab][colab-icon]][amx]
 # Anything V3  [![Open In Colab][colab-icon]][av3]
-# Anything "V4"  [![Open In Colab][colab-icon]][av4]  
+# Anything "V4"  [![Open In Colab][colab-icon]][av4]
 # Baka-Diffusion!  [![Open In Colab][colab-icon]][bd]
-# DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]  
-# Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]  
-# Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]  
-# Everything  [![Open In Colab][colab-icon]][evry]  
-# Evt_V3  [![Open In Colab][colab-icon]][evt3]  
-# Hentai Diffusion 16 - 19  [![Open In Colab][colab-icon]][hd]  
-# HDDream-G  [![Open In Colab][colab-icon]][hddg]  
-# Ligne Claire Anime  [![Open In Colab][colab-icon]][lca]  
-# Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]  
-# Momocha Mix  [![Open In Colab][colab-icon]][mcmx]  
-# Midnight Mixes  [![Open In Colab][colab-icon]][mnmx]  
-# OpenAnimeJourney  [![Open In Colab][colab-icon]][oaj]  
-# OrangeMixs  [![Open In Colab][colab-icon]][omx]  
-# ProtoThing_200  [![Open In Colab][colab-icon]][p200]  
-# Pastel Mix   [![Open In Colab][colab-icon]][ptmx]  
-# Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]  
-# Shirayuki Model  [![Open In Colab][colab-icon]][sryk]  
-# WaifuAnything  [![Open In Colab][colab-icon]][wany]  
-# Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]  
+# DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]
+# Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]
+# Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
+# Everything  [![Open In Colab][colab-icon]][evry]
+# Evt_V3  [![Open In Colab][colab-icon]][evt3]
+# Hentai Diffusion 16 - 19  [![Open In Colab][colab-icon]][hd]
+# HDDream-G  [![Open In Colab][colab-icon]][hddg]
+# Ligne Claire Anime  [![Open In Colab][colab-icon]][lca]
+# Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
+# Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
+# Midnight Mixes  [![Open In Colab][colab-icon]][mnmx]
+# OpenAnimeJourney  [![Open In Colab][colab-icon]][oaj]
+# OrangeMixs  [![Open In Colab][colab-icon]][omx]
+# ProtoThing_200  [![Open In Colab][colab-icon]][p200]
+# Pastel Mix   [![Open In Colab][colab-icon]][ptmx]
+# Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]
+# Shirayuki Model  [![Open In Colab][colab-icon]][sryk]
+# WaifuAnything  [![Open In Colab][colab-icon]][wany]
+# Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]
 
 <!-- -->
 [colab-icon]: https://colab.research.google.com/assets/colab-badge.svg
