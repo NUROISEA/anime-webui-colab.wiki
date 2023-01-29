@@ -20,11 +20,11 @@ transfer.sh    | Unlimited* | 14 days
 > A free bucket is provided by keep.sh for public use. Files are **limited to 500MB** and are **deleted 24 hours after upload**
 
 ## [temp.sh](https://temp.sh/)
-**AS OF 2022-01-07 YOU CANNOT UPLOAD USING THIS SITE. Please use another host.**
 > Files **expire after 3 days** 
 > Current file size limit is **4GB**
 
 ## [transfer.sh](https://transfer.sh/)
+**AS OF 2023-01-29, you cannot upload from this site, please use another**
 > Files stored for **336h0m0s**
 > **Unlimited\* upload**
 
