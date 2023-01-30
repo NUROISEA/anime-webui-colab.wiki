@@ -139,6 +139,18 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2013212075, Size: 512x768, Model 
 # OrangeMixs  [![Open In Colab][colab-icon]][omx]
 # ProtoThing_200  [![Open In Colab][colab-icon]][p200]
 # Pastel Mix   [![Open In Colab][colab-icon]][ptmx]
+<details>
+<summary>Samples</summary>
+
+![](images/pastel-mix.png)
+
+```
+masterpiece, best quality, ultra-detailed, illustration, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, ((bad anatomy)), ((bad hands)), text, missing finger, extra digits, fewer digits, blurry, ((mutated hands and fingers)), (poorly drawn face), ((mutation)), ((deformed face)), (ugly), ((bad proportions)), ((extra limbs)), extra face, (double head), (extra head), ((extra feet)), monster, logo, cropped, worst quality, low quality, normal quality, jpeg, humpbacked, long body, long neck, ((jpeg artifacts))
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 650973165, Size: 512x768, Model hash: 88c54301, Model: pastelmix-better-vae-fp16, Batch size: 5, Batch pos: 0, ENSD: 31337
+```
+</details>
+
 # Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]
 # Shirayuki Model  [![Open In Colab][colab-icon]][sryk]
 # WaifuAnything  [![Open In Colab][colab-icon]][wany]
