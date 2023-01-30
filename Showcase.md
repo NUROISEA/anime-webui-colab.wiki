@@ -81,13 +81,61 @@ Steps: 20, Sampler: DPM++ 2S a, CFG scale: 8, Seed: 3134184680, Size: 512x768, M
 
 # Everything  [![Open In Colab][colab-icon]][evry]
 # Evt_V3  [![Open In Colab][colab-icon]][evt3]
+<details>
+<summary>Samples</summary>
+
+![](images/evt-v3.png)
+
+```
+best quality, illustration, highly detailed, masterpiece, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, (worst quality, low quality, normal quality:1.2), jpeg artifacts, signature, watermark, username, blurry,artist name,bad feet
+Steps: 20, Sampler: Euler, CFG scale: 11, Seed: 2996083612, Size: 512x768, Model hash: e02601f3, Model: Evt_V3_ema, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Hentai Diffusion 16 - 19  [![Open In Colab][colab-icon]][hd]
 # HDDream-G  [![Open In Colab][colab-icon]][hddg]
+<details>
+<summary>Samples</summary>
+
+![](images/hddream-g.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 1063791060, Size: 512x768, Model hash: 796c3e61, Model: HDDream-Gape, Batch size: 5, Batch pos: 0, Clip skip: 2, ENSD: 31337
+```
+</details>
+
 # Ligne Claire Anime  [![Open In Colab][colab-icon]][lca]
+<details>
+<summary>Samples</summary>
+
+![](images/ligne-claire-anime.png)
+
+```
+masterpiece, best quality, flat color, ligne claire, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 218129357, Size: 512x768, Model hash: ee5b91da, Model: ligne_claire_anime_diffusion_v1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
 # Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
 # Midnight Mixes  [![Open In Colab][colab-icon]][mnmx]
 # OpenAnimeJourney  [![Open In Colab][colab-icon]][oaj]
+<details>
+<summary>Samples</summary>
+
+![](images/openanimejourney.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2013212075, Size: 512x768, Model hash: 6d8e8dbb, Model: OpenAnimeJourney, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # OrangeMixs  [![Open In Colab][colab-icon]][omx]
 # ProtoThing_200  [![Open In Colab][colab-icon]][p200]
 # Pastel Mix   [![Open In Colab][colab-icon]][ptmx]
