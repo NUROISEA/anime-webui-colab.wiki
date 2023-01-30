@@ -66,7 +66,6 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 95739234, Size: 512x768
 
 # DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]
 # Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]
-# Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
 <details>
 <summary>Samples</summary>
 
@@ -79,6 +78,7 @@ Steps: 20, Sampler: DPM++ 2S a, CFG scale: 8, Seed: 3134184680, Size: 512x768, M
 ```
 </details>
 
+# Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
 # Everything  [![Open In Colab][colab-icon]][evry]
 # Evt_V3  [![Open In Colab][colab-icon]][evt3]
 <details>
