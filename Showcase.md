@@ -35,7 +35,35 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 1953490482, Size: 512x768, Model 
 </details>
 
 # AnyGape Mix  [![Open In Colab][colab-icon]][agmx]
+<details>
+<summary>Samples</summary>
+
+![](images/anygape-anyely.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1994279161, Size: 512x768, Model hash: 20072b98, Model: AnyV3Ga+ElysiumV3, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]
+<details>
+<summary>Samples</summary>
+
+**This is not the accurate representation of the model**
+
+I'm not good enough to prompt with this model... :(
+
+![](images/animeinourworld.png)
+
+```
+mksks style, best quality, (ultra detailed:1.4), (professional photograph:1.4), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait, room
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2047552754, Size: 512x768, Model hash: ce5f2d71, Model: animeinourworldep2, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Anything Mix  [![Open In Colab][colab-icon]][amx]
 # Anything V3  [![Open In Colab][colab-icon]][av3]
 <details>
@@ -153,7 +181,31 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 650973165, Size: 512x76
 
 # Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]
 # Shirayuki Model  [![Open In Colab][colab-icon]][sryk]
+<details>
+<summary>Samples</summary>
+
+![](images/shirayuki.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 4190867766, Size: 512x768, Model hash: 76fe9d5f, Model: Shirayuki_Anime_V1-fp16, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # WaifuAnything  [![Open In Colab][colab-icon]][wany]
+<details>
+<summary>Samples</summary>
+
+![](images/waifu-anything.png)
+
+```
+absurdres, highres, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3)
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2302011147, Size: 512x768, Model hash: 47f8edb5, Model: WaifuAnything-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2, ENSD: 31337
+```
+</details>
+
 # Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]
 
 <!-- -->
