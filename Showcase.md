@@ -65,6 +65,92 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2047552754, Size: 512x768, Mode
 </details>
 
 # Anything Mix  [![Open In Colab][colab-icon]][amx]
+<details>
+<summary>Samples: anything-berry-30</summary>
+
+![](images/anything-mix-anythingberry.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2381840328, Size: 512x768, Model hash: 95f3e3e6d7, Model: anything-berry-30, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: anything-f222-15</summary>
+
+![](images/anything-mix-anything-f222.png)
+
+Yes, they are somewhat the same with anything-f222-15-elysiumv2-10
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3519184127, Size: 512x768, Model hash: e11848a2, Model: anything-f222-15, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: anything-f222-15-elysiumv2-10</summary>
+
+![](images/anything-mix-anything-f222-elysium.png)
+
+Yes, they are somewhat the same with anything-f222-15
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3519184127, Size: 512x768, Model hash: de0f7d99, Model: anything-f222-15-elysiumv2-10, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: berrymix-v3</summary>
+
+![](images/anything-mix-berrymix.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 4229566751, Size: 512x768, Model hash: 535d98a3, Model: berrymix-v3, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: blossom-extract</summary>
+
+![](images/anything-mix-blossom-extract.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3471092210, Size: 512x768, Model hash: 5b67187b, Model: blossom-extract, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: hentai-elysium-50</summary>
+
+![](images/anything-mix-hentai-elysium.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3877371983, Size: 512x768, Model hash: 36e57074, Model: hentai-elysium-50, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: nutmeg-mix</summary>
+
+![](images/anything-mix-nutmeg.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model hash: 6f43ab78a8, Model: nutmeg-mix, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Anything V3  [![Open In Colab][colab-icon]][av3]
 <details>
 <summary>Samples</summary>
