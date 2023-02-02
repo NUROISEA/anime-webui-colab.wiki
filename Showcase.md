@@ -165,6 +165,30 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model 
 </details>
 
 # Anything "V4"  [![Open In Colab][colab-icon]][av4]
+<details>
+<summary>Samples: anything-v4</summary>
+
+![](images/anything-v4.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1934524837, Size: 512x768, Model hash: 8730250a, Model: anything-v4.0-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
+<details>
+<summary>Samples: anything-v4.5</summary>
+
+![](images/anything-v4-5.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1934524837, Size: 512x768, Model hash: 25a25911, Model: anything-v4.5-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Baka-Diffusion!  [![Open In Colab][colab-icon]][bd]
 <details>
 <summary>Samples</summary>
@@ -193,6 +217,38 @@ Steps: 20, Sampler: DPM++ 2S a, CFG scale: 8, Seed: 3134184680, Size: 512x768, M
 </details>
 
 # Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
+<details>
+<summary>Samples: Elysium-Anime-v1</summary>
+
+![](images/elysium-v1.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x768, Model hash: 44bf0551, Model: Elysium_Anime_V1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Elysium-Anime-v2</summary>
+
+![](images/elysium-v2.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x768, Model hash: 6b508e59, Model: Elysium_Anime_V2, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Elysium-Anime-v3</summary>
+
+![](images/elysium-v3.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x768, Model hash: 1a97f4ef, Model: Elysium_Anime_V3, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Everything  [![Open In Colab][colab-icon]][evry]
 # Evt_V3  [![Open In Colab][colab-icon]][evt3]
 <details>
