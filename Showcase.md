@@ -20,6 +20,107 @@ prompt here
 -->
 
 # 7th_Layer  [![Open In Colab][colab-icon]][7thl]
+<details>
+<summary>Samples: 7th_anime_v1.1</summary>
+
+![](images/7a11.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: 43337cab, Model: 7th_anime_v1.1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v2_A</summary>
+
+![](images/7a2a.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: ad022e00, Model: 7th_anime_v2_A, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v2_B</summary>
+
+![](images/7a2b.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: ef8e1b92, Model: 7th_anime_v2_B, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v2_C</summary>
+
+![](images/7a2c.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: 31db6b43, Model: 7th_anime_v2_C, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v2_G</summary>
+
+![](images/7a2g.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: f5a3cfa2, Model: 7th_anime_v2_G, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v3_A</summary>
+
+![](images/7a3a.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: 6b3ba9a7, Model: 7th_anime_v3_A, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v3_B</summary>
+
+![](images/7a3b.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: 6b3ba9a7, Model: 7th_anime_v3_B, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: 7th_anime_v3_C</summary>
+
+![](images/7a3c.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: 6b3ba9a7, Model: 7th_anime_v3_C, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Abyss_7th_layer</summary>
+
+![](images/7abyss_7th.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: ffa7b160, Model: Abyss_7th_layer, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: abyss_7th_layerG1</summary>
+
+![](images/7abyss_7thg1.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4) , (monochrome:1.1)
+Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x768, Model hash: ffa7b160, Model: abyss_7th_layerG1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
 
 # 8528-diffusion  [![Open In Colab][colab-icon]][8528]
 <details>
