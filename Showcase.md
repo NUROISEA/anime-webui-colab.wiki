@@ -351,6 +351,38 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x7
 </details>
 
 # Everything  [![Open In Colab][colab-icon]][evry]
+<details>
+<summary>Samples: Everything V1 A</summary>
+
+![](images/ev1a.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1049321355, Size: 512x768, Model hash: dcb22d72, Model: Everything V1 A, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Everything V1 Final</summary>
+
+![](images/ev1f.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1049321355, Size: 512x768, Model hash: 16b94b40, Model: Everything V1 Final , Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Everything V1B</summary>
+
+![](images/ev1b.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1049321355, Size: 512x768, Model hash: 85324ff8, Model: Everything V1B, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Evt_V3  [![Open In Colab][colab-icon]][evt3]
 <details>
 <summary>Samples</summary>
@@ -365,6 +397,48 @@ Steps: 20, Sampler: Euler, CFG scale: 11, Seed: 2996083612, Size: 512x768, Model
 </details>
 
 # Hentai Diffusion 16 - 19  [![Open In Colab][colab-icon]][hd]
+<details>
+<summary>Samples: HD16</summary>
+
+![](images/hd16.png)
+
+```
+best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Model hash: ad9d652c, Model: HD-16-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: HD17</summary>
+
+![](images/hd17.png)
+
+```
+best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Model hash: d3efaade, Model: HD-17-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: HD18</summary>
+
+![](images/hd18.png)
+
+```
+best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Model hash: 9bda296f, Model: HD-18-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: HD19</summary>
+
+![](images/hd19.png)
+
+```
+best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Model hash: 29047e6e, Model: HD-19-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # HDDream-G  [![Open In Colab][colab-icon]][hddg]
 <details>
 <summary>Samples</summary>
@@ -393,7 +467,51 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 218129357, Size: 512x768, Model
 
 # Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
 # Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
+<details>
+<summary>Samples</summary>
+
+![](images/momocha-e7.png)
+
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 3143084997, Size: 512x768, Model hash: 104f3c27, Model: momocha-6E7-0.315-AD-E7-0.15-WS, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Midnight Mixes  [![Open In Colab][colab-icon]][mnmx]
+<details>
+<summary>Samples: Midnight Maple</summary>
+
+![](images/midnight-maple.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4), (monochrome:1.1)
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1104229297, Size: 512x768, Model hash: f5522684, Model: Midnight Maple, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Melt</summary>
+
+![](images/midnight-melt.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4), (monochrome:1.1)
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1104229297, Size: 512x768, Model hash: dfd6168e, Model: Midnight Melt, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Mixer Melt</summary>
+
+![](images/midnight-mixer-melt.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality:1.4), (low quality:1.4), (monochrome:1.1)
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1104229297, Size: 512x768, Model hash: 1c4191d9, Model: Midnight Mixer Melt, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # OpenAnimeJourney  [![Open In Colab][colab-icon]][oaj]
 <details>
 <summary>Samples</summary>
@@ -409,6 +527,28 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2013212075, Size: 512x768, Model 
 
 # OrangeMixs  [![Open In Colab][colab-icon]][omx]
 # ProtoThing_200  [![Open In Colab][colab-icon]][p200]
+<details>
+<summary>Samples: AmbrosiaFusion</summary>
+
+![](images/protothing-ambrosia.png)
+
+```
+(masterpiece), best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: sketch by bad-artist, bad_prompt_version2, deformed, blurry, lowres, bad anatomy, text, error, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name, kitsch, ugly, grain, ugly, disgusting, poorly drawn, childish, mutilated, mangled, old
+Steps: 20, Sampler: DPM++ SDE, CFG scale: 7, Seed: 1533867963, Size: 512x768, Model hash: 8866711d, Model: AmbrosiaFusion, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: ProtoThing_200</summary>
+
+![](images/protothing-200.png)
+
+```
+(masterpiece), best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: sketch by bad-artist, bad_prompt_version2, deformed, blurry, lowres, bad anatomy, text, error, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name, kitsch, ugly, grain, ugly, disgusting, poorly drawn, childish, mutilated, mangled, old
+Steps: 20, Sampler: DPM++ SDE, CFG scale: 7, Seed: 1533867963, Size: 512x768, Model hash: 4e7ffd65, Model: ProtoThing_200, Batch size: 5, Batch pos: 0
+```
+</details>
+
 # Pastel Mix   [![Open In Colab][colab-icon]][ptmx]
 <details>
 <summary>Samples</summary>
@@ -450,6 +590,29 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2302011147, Size: 512x768, Mode
 </details>
 
 # Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]
+Waifu diffusion 1.4 models refuses to load in colab, so unfortunately no samples for now :(
+
+<details>
+<summary>Samples: wd-v1-3-float32</summary>
+
+![](images/wd13.png)
+
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2243652351, Size: 512x768, Model hash: 4470c325, Model: wd-v1-3-float32, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: wd-1-3-5_80000-fp32</summary>
+
+![](images/wd135.png)
+
+```
+high quality, best quality, absurdres, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 3519564365, Size: 512x768, Model hash: d8d6f0ba, Model: wd-1-3-5_80000-fp32, Batch size: 5, Batch pos: 0
+```
+</details>
 
 <!-- -->
 [colab-icon]: https://colab.research.google.com/assets/colab-badge.svg
