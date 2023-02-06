@@ -12,7 +12,6 @@ I'm trying to complete this, hang tight :)
 <summary>Samples</summary>
 
 ![](images/file.png)
-
 ```
 prompt here
 ```
@@ -23,7 +22,7 @@ prompt here
 <details>
 <summary>Samples: 7th_anime_v1.1</summary>
 
-![](images/7a11.png)
+![](images/7th_layer/7a11.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -33,7 +32,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v2_A</summary>
 
-![](images/7a2a.png)
+![](images/7th_layer/7a2a.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -43,7 +42,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v2_B</summary>
 
-![](images/7a2b.png)
+![](images/7th_layer/7a2b.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -53,7 +52,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v2_C</summary>
 
-![](images/7a2c.png)
+![](images/7th_layer/7a2c.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -63,7 +62,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v2_G</summary>
 
-![](images/7a2g.png)
+![](images/7th_layer/7a2g.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -73,7 +72,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v3_A</summary>
 
-![](images/7a3a.png)
+![](images/7th_layer/7a3a.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -83,7 +82,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v3_B</summary>
 
-![](images/7a3b.png)
+![](images/7th_layer/7a3b.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -93,7 +92,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: 7th_anime_v3_C</summary>
 
-![](images/7a3c.png)
+![](images/7th_layer/7a3c.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -103,7 +102,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: Abyss_7th_layer</summary>
 
-![](images/7abyss_7th.png)
+![](images/7th_layer/7abyss_7th.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -113,7 +112,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 </details><details>
 <summary>Samples: abyss_7th_layerG1</summary>
 
-![](images/7abyss_7thg1.png)
+![](images/7th_layer/7abyss_7thg1.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -169,7 +168,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2047552754, Size: 512x768, Mode
 <details>
 <summary>Samples: anything-berry-30</summary>
 
-![](images/anything-mix-anythingberry.png)
+![](images/anything_mix/anything-mix-anythingberry.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -181,7 +180,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2381840328, Size: 512x768, Model 
 <details>
 <summary>Samples: anything-f222-15</summary>
 
-![](images/anything-mix-anything-f222.png)
+![](images/anything_mix/anything-mix-anything-f222.png)
 
 Yes, they are somewhat the same with anything-f222-15-elysiumv2-10
 ```
@@ -194,7 +193,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3519184127, Size: 512x768, Model 
 <details>
 <summary>Samples: anything-f222-15-elysiumv2-10</summary>
 
-![](images/anything-mix-anything-f222-elysium.png)
+![](images/anything_mix/anything-mix-anything-f222-elysium.png)
 
 Yes, they are somewhat the same with anything-f222-15
 ```
@@ -207,7 +206,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3519184127, Size: 512x768, Model 
 <details>
 <summary>Samples: berrymix-v3</summary>
 
-![](images/anything-mix-berrymix.png)
+![](images/anything_mix/anything-mix-berrymix.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -219,7 +218,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 4229566751, Size: 512x768, Model 
 <details>
 <summary>Samples: blossom-extract</summary>
 
-![](images/anything-mix-blossom-extract.png)
+![](images/anything_mix/anything-mix-blossom-extract.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -231,7 +230,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3471092210, Size: 512x768, Model 
 <details>
 <summary>Samples: hentai-elysium-50</summary>
 
-![](images/anything-mix-hentai-elysium.png)
+![](images/anything_mix/anything-mix-hentai-elysium.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -243,7 +242,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 3877371983, Size: 512x768, Model 
 <details>
 <summary>Samples: nutmeg-mix</summary>
 
-![](images/anything-mix-nutmeg.png)
+![](images/anything_mix/anything-mix-nutmeg.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -269,7 +268,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model 
 <details>
 <summary>Samples: anything-v4</summary>
 
-![](images/anything-v4.png)
+![](images/anything_v4/anything-v4.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -281,7 +280,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1934524837, Size: 512x7
 <details>
 <summary>Samples: anything-v4.5</summary>
 
-![](images/anything-v4-5.png)
+![](images/anything_v4/anything-v4-5.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -304,6 +303,107 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 95739234, Size: 512x768
 </details>
 
 # DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]
+<details>
+<summary>Samples: Docs 50 - 50 V2</summary>
+
+![](images/drbobs_mixed_models/doc-5050.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 58ac94b1, Model: Docs 50 - 50 V2, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Mix</summary>
+
+![](images/drbobs_mixed_models/doc-mm.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 4048130a, Model: Midnight Mix, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Mix Alt</summary>
+
+![](images/drbobs_mixed_models/doc-mma.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 446d6762, Model: Midnight Mix Alt, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Mixer Alt V2</summary>
+
+![](images/drbobs_mixed_models/doc-mma2.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 446d6762, Model: Midnight Mixer Alt V2 , Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Mixer V2</summary>
+
+![](images/drbobs_mixed_models/doc-mm2.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 446d6762, Model: Midnight Mixer V2 , Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Midnight Shake</summary>
+
+![](images/drbobs_mixed_models/doc-ms.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 4048130a, Model: Midnight Shake , Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Yohan Bake V1</summary>
+
+![](images/drbobs_mixed_models/doc-yb1.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 4048130a, Model: Yohan Bake V1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Yohan Potluck V1</summary>
+
+![](images/drbobs_mixed_models/doc-yp1.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: bc82ce1a, Model: Yohan Potluck V1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Yohan Potluck V2</summary>
+
+![](images/drbobs_mixed_models/doc-yp2.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 356b2f4c, Model: Yohan Potluck V2, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Yohan Spiced V1</summary>
+
+![](images/drbobs_mixed_models/doc-ys1.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: fe15b5bd, Model: Yohan Spiced V1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: Yohan Spiced V2</summary>
+
+![](images/drbobs_mixed_models/doc-ys2.png)
+```
+best quality, ultra-detailed, masterpiece, beautiful lighting, intricate (high detail:1.2), 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: multiple girls, lowres, text, error, missing arms, missing legs, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, out of frame, extra fingers, mutated hands, (poorly drawn hands), (poorly drawn face), (mutation), (deformed breasts), (ugly), blurry, (bad anatomy), (bad proportions), (extra limbs), cloned face, flat color, monochrome, limited palette
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Model hash: 4048130a, Model: Yohan Spiced V2, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
+
 # Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]
 <details>
 <summary>Samples</summary>
@@ -321,7 +421,7 @@ Steps: 20, Sampler: DPM++ 2S a, CFG scale: 8, Seed: 3134184680, Size: 512x768, M
 <details>
 <summary>Samples: Elysium-Anime-v1</summary>
 
-![](images/elysium-v1.png)
+![](images/elysium_anime/elysium-v1.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -331,7 +431,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x7
 </details><details>
 <summary>Samples: Elysium-Anime-v2</summary>
 
-![](images/elysium-v2.png)
+![](images/elysium_anime/elysium-v2.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -341,7 +441,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x7
 </details><details>
 <summary>Samples: Elysium-Anime-v3</summary>
 
-![](images/elysium-v3.png)
+![](images/elysium_anime/elysium-v3.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -354,7 +454,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x7
 <details>
 <summary>Samples: Everything V1 A</summary>
 
-![](images/ev1a.png)
+![](images/everything/ev1a.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -364,7 +464,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1049321355, Size: 512x768, Mode
 </details><details>
 <summary>Samples: Everything V1 Final</summary>
 
-![](images/ev1f.png)
+![](images/everything/ev1f.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -374,7 +474,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1049321355, Size: 512x768, Mode
 </details><details>
 <summary>Samples: Everything V1B</summary>
 
-![](images/ev1b.png)
+![](images/everything/ev1b.png)
 
 ```
 masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -400,7 +500,7 @@ Steps: 20, Sampler: Euler, CFG scale: 11, Seed: 2996083612, Size: 512x768, Model
 <details>
 <summary>Samples: HD16</summary>
 
-![](images/hd16.png)
+![](images/hentai_diffusion/hd16.png)
 
 ```
 best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -410,7 +510,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Mod
 </details><details>
 <summary>Samples: HD17</summary>
 
-![](images/hd17.png)
+![](images/hentai_diffusion/hd17.png)
 
 ```
 best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -420,7 +520,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Mod
 </details><details>
 <summary>Samples: HD18</summary>
 
-![](images/hd18.png)
+![](images/hentai_diffusion/hd18.png)
 
 ```
 best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -430,7 +530,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Mod
 </details><details>
 <summary>Samples: HD19</summary>
 
-![](images/hd19.png)
+![](images/hentai_diffusion/hd19.png)
 
 ```
 best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -466,6 +566,8 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 218129357, Size: 512x768, Model
 </details>
 
 # Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
+
+
 # Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
 <details>
 <summary>Samples</summary>
@@ -483,7 +585,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 3143084997, Size: 512x768, Mode
 <details>
 <summary>Samples: Midnight Maple</summary>
 
-![](images/midnight-maple.png)
+![](images/midnight_mixes/midnight-maple.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -493,7 +595,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1104229297, Size: 512x768, Mode
 </details><details>
 <summary>Samples: Midnight Melt</summary>
 
-![](images/midnight-melt.png)
+![](images/midnight_mixes/midnight-melt.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -503,7 +605,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1104229297, Size: 512x768, Mode
 </details><details>
 <summary>Samples: Midnight Mixer Melt</summary>
 
-![](images/midnight-mixer-melt.png)
+![](images/midnight_mixes/midnight-mixer-melt.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -530,7 +632,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2013212075, Size: 512x768, Model 
 <details>
 <summary>Samples: AmbrosiaFusion</summary>
 
-![](images/protothing-ambrosia.png)
+![](images/protothing/protothing-ambrosia.png)
 
 ```
 (masterpiece), best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -540,7 +642,7 @@ Steps: 20, Sampler: DPM++ SDE, CFG scale: 7, Seed: 1533867963, Size: 512x768, Mo
 </details><details>
 <summary>Samples: ProtoThing_200</summary>
 
-![](images/protothing-200.png)
+![](images/protothing/protothing-200.png)
 
 ```
 (masterpiece), best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -595,7 +697,7 @@ Waifu diffusion 1.4 models refuses to load in colab, so unfortunately no samples
 <details>
 <summary>Samples: wd-v1-3-float32</summary>
 
-![](images/wd13.png)
+![](images/waifu_diffusion/wd13.png)
 
 ```
 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
@@ -605,7 +707,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2243652351, Size: 512x768, Mode
 </details><details>
 <summary>Samples: wd-1-3-5_80000-fp32</summary>
 
-![](images/wd135.png)
+![](images/waifu_diffusion/wd135.png)
 
 ```
 high quality, best quality, absurdres, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
