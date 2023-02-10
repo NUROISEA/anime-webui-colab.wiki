@@ -566,7 +566,70 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 218129357, Size: 512x768, Model
 </details>
 
 # Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
+<details>
+<summary>Samples: AnyWolpGyokaiElysium</summary>
 
+![](images/m_playground/awge.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model hash: 24ea818f, Model: AnyWolpGyokaiElysium, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: ArchonF222-fp16</summary>
+
+![](images/m_playground/af222.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 34190610, Size: 512x768, Model hash: 395e8ecf, Model: ArchonF222-fp16, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: ArchonInstagram-fp16</summary>
+
+![](images/m_playground/ainsta.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 571291209, Size: 512x768, Model hash: edc89d4c, Model: ArchonInstagram-fp16, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: BerryMix-v2</summary>
+
+![](images/m_playground/bmv2.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 1583197541, Size: 512x768, Model hash: 6db31e74, Model: BerryMix-v2, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: healysAnimeBlend_17</summary>
+
+![](images/m_playground/hab17.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 605685778, Size: 512x768, Model hash: 8a3b8d01, Model: healysAnimeBlend_17, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: kribomix-v1-fp16</summary>
+
+![](images/m_playground/kbm.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2180911420, Size: 512x768, Model hash: 3b6b93ab, Model: kribomix-v1-fp16, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details><details>
+<summary>Samples: padoruDiffusion_1</summary>
+
+![](images/m_playground/pd1.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2465614396, Size: 512x768, Model hash: 42d1c972, Model: padoruDiffusion_1, Batch size: 5, Batch pos: 0, Clip skip: 2
+```
+</details>
 
 # Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
 <details>
@@ -628,6 +691,89 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2013212075, Size: 512x768, Model 
 </details>
 
 # OrangeMixs  [![Open In Colab][colab-icon]][omx]
+<details>
+<summary>Samples: AbyssOrangeMix_base</summary>
+
+![](images/orangemixs/aom_b.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: bbd2621f3e, Model: AbyssOrangeMix_base, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: AbyssOrangeMix2_sfw</summary>
+
+![](images/orangemixs/aom2_sfw.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: 038ba203d8, Model: AbyssOrangeMix2_sfw, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: BloodNightOrangeMix</summary>
+
+![](images/orangemixs/bnom.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: f8aff727ba, Model: BloodNightOrangeMix, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: BloodOrangeMix_half</summary>
+
+![](images/orangemixs/bom_h.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: b2168aaa59, Model: BloodOrangeMix_half, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: EerieOrangeMix_base</summary>
+
+![](images/orangemixs/eom_b.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: 21b59ba97f, Model: EerieOrangeMix_base, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: EerieOrangeMix2_base</summary>
+
+![](images/orangemixs/eom2_b.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: 4d99954c18, Model: EerieOrangeMix2_base, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: ElderOrangeMix</summary>
+
+![](images/orangemixs/elom.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: e9e578f4ee, Model: ElderOrangeMix, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: ElyNightOrangeMix</summary>
+
+![](images/orangemixs/enom.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: c3cdb41298, Model: ElyNightOrangeMix, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: ElyOrangeMix_half</summary>
+
+![](images/orangemixs/elyom_h.png)
+```
+1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: (worst quality, low quality:1.3), (depth of field, blurry:1.2), (greyscale, monochrome:1.1), 3D face, nose, cropped, lowres, text, jpeg artifacts, signature, watermark, username, blurry, artist name, trademark, watermark, title, (tan, muscular, loli, petite, child, infant, toddlers, chibi, sd character:1.1), multiple view, Reference sheet,
+Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x768, Model hash: 167c99b2eb, Model: ElyOrangeMix_half, Batch size: 5, Batch pos: 0
+```
+</details>
+
 # ProtoThing_200  [![Open In Colab][colab-icon]][p200]
 <details>
 <summary>Samples: AmbrosiaFusion</summary>
@@ -664,6 +810,18 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 650973165, Size: 512x76
 ```
 </details>
 
+# Plat Diffusion [![Open In Colab][colab-icon]][pd13]
+<details>
+<summary>Samples</summary>
+
+![](images/plat-diffusion-131.png)
+```
+masterpiece, best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: nsfw, worst quality, low quality, deleted, lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2945537506, Size: 512x768, Model hash: e12c2439e5, Model: plat-v1-3-1
+```
+</details>
+
 # Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]
 # Shirayuki Model  [![Open In Colab][colab-icon]][sryk]
 <details>
@@ -692,8 +850,6 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2302011147, Size: 512x768, Mode
 </details>
 
 # Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]
-Waifu diffusion 1.4 models refuses to load in colab, so unfortunately no samples for now :(
-
 <details>
 <summary>Samples: wd-v1-3-float32</summary>
 
@@ -713,6 +869,24 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2243652351, Size: 512x768, Mode
 high quality, best quality, absurdres, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
 Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry
 Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 3519564365, Size: 512x768, Model hash: d8d6f0ba, Model: wd-1-3-5_80000-fp32, Batch size: 5, Batch pos: 0
+```
+</details><details>
+<summary>Samples: wd-1-4-anime_e1</summary>
+
+![](images/waifu_diffusion/wd14e1.png)
+```
+masterpiece, best quality, high quality, absurdres, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: worst quality, low quality, medium quality, deleted, lowres, comic, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1745367680, Size: 512x768, Model hash: e8f4b2225b, Model: wd-1-4-anime_e1
+```
+</details><details>
+<summary>Samples: wd-1-4-epoch2-fp16</summary>
+
+![](images/waifu_diffusion/wd14e2.png)
+```
+masterpiece, best quality, high quality, absurdres, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
+Negative prompt: worst quality, low quality, medium quality, deleted, lowres, comic, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, jpeg artifacts, signature, watermark, username, blurry
+Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1745367680, Size: 512x768, Model hash: 6e47d54307, Model: wd-1-4-epoch2-fp16
 ```
 </details>
 
