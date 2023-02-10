@@ -496,18 +496,8 @@ Steps: 20, Sampler: Euler, CFG scale: 11, Seed: 2996083612, Size: 512x768, Model
 ```
 </details>
 
-# Hentai Diffusion 16 - 19  [![Open In Colab][colab-icon]][hd]
+# Hentai Diffusion 17 - 19  [![Open In Colab][colab-icon]][hd]
 <details>
-<summary>Samples: HD16</summary>
-
-![](images/hentai_diffusion/hd16.png)
-
-```
-best quality, 1girl, blonde hair, short hair, wavy hair, blue eyes, hair ribbon, blue ribbon, sleeveless shirt, portrait
-Negative prompt: lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
-Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Model hash: ad9d652c, Model: HD-16-pruned, Batch size: 5, Batch pos: 0, Clip skip: 2
-```
-</details><details>
 <summary>Samples: HD17</summary>
 
 ![](images/hentai_diffusion/hd17.png)
