@@ -22,3 +22,5 @@ If you don't already have a ngrok token, you can follow [this guide](https://git
 The other three are okay, but sometimes they might be slow. But kinda better than gradio.
 
 Gradio is fine if you are just doing some quick prompting experiments and don't use high resolutions.
+
+`ngrok >> remotemoe > cloudflared > localhostrun >> gradio`
