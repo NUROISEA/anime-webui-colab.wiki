@@ -29,6 +29,6 @@ If you wish to download them as a `.zip` you can go to your Drive, go to the `ou
 Upon entering you would see a folder which is the date, right click on it and download as zip. 
 
 
-=https://user-images.githubusercontent.com/120075289/222424263-e299df67-e8a0-4566-a1ae-bf295b482960.mp4
+https://user-images.githubusercontent.com/120075289/222424263-e299df67-e8a0-4566-a1ae-bf295b482960.mp4
 
 
