@@ -1,6 +1,8 @@
 It saves your generations to Google Drive directly. 
 
-A QoL toggle so you don't have to run the next cell to zip the images and then be copied to Google Drive.
+A QoL toggle so you don't have to run the next cell to zip the images and then be copied to Google Drive. 
+
+A safety net of sorts if Google Colab decides to disconnect you since you have been generating too much and cannot zip your images. 
 
 ## `output_drive_folder`
 
@@ -12,12 +14,11 @@ Inside that, there would be an `outputs` folder containing every generation you 
 
 ## The 💾 `Saving images` cell
 
-If you have this enabled, this would be rendered useless (as of 2023-03-02) since you already have it in your drive.
+If you have `outputs_to_drive` enabled, this cell would be rendered useless (as of 2023-03-02) since you already have it in your drive.
 
 If you wish to download them as a `.zip` you can go to your Drive, go to the `outputs` folder and enter any of the following folders:
 
 ![image](https://user-images.githubusercontent.com/120075289/222422813-c78e6576-d41c-411a-838a-fd5d865d1bca.png)
-
 
 - `txt2img-images` would contain your generations one by one
 - `txt2img-grids` would contain the grids of images if you use batch count/size
@@ -26,9 +27,11 @@ If you wish to download them as a `.zip` you can go to your Drive, go to the `ou
 - `img2img-grids` would contain the grids of image to image generations if you use batch count/size
 - `extras-images` would contain images that you upscaled/cropped using the extras tab of the web ui
 
-Upon entering you would see a folder which is the date, right click on it and download as zip. 
+Upon entering you would see a folder which is the date, right click on it and download as zip. The zipping process could take a couple of minutes depending on the amount of images you have generated, please be patient. 😁
 
+The following GIF is a demonstration of the entire process:
 
-https://user-images.githubusercontent.com/120075289/222424263-e299df67-e8a0-4566-a1ae-bf295b482960.mp4
+![chrome_XEs45FPa6b](https://user-images.githubusercontent.com/120075289/222427079-b39f29b8-80f2-44e1-8f58-2993ece1c345.gif)
+
 
 
