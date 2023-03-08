@@ -19,8 +19,10 @@ Another uncommon occurrences is you would disconnect out of nowhere and it would
 
 If you don't already have a ngrok token, you can follow [this guide](https://github.com/NUROISEA/anime-webui-colab/wiki/Using-ngrok).
 
-The other three are okay, but sometimes they might be slow, depending on how far away is the Google Colab servers from your geographical location.
+If you cant be bothered to get an ngrok token, I recommend remotemoe. :)
+
+The other two are okay, but sometimes they might be slow, depending on how far away is the Google Colab servers from your geographical location.
 
 Gradio is fine if you are just doing some quick prompting experiments and don't use high resolutions as often.
 
-`ngrok >> remotemoe > cloudflared > localhostrun >> gradio`
+`ngrok >> remotemoe >> cloudflared or localhostrun >> gradio`
