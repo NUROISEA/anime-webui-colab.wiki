@@ -5,7 +5,7 @@ Click `Samples` to see.
 >**This page might take a while to load!!**
 
 # **WILL NOT BE UPDATED**
-Editing this one is quite a pain, tbh (file handling and stuff) so I am making a another site that I thik would be a lot better, which you can check out here: https://anime-webui-colab.github.io/showcase/
+Editing this one is quite a pain, tbh (file handling and stuff) so I am making a another site that I think would be a lot better, which you can check out here: https://anime-webui-colab.github.io/showcase/
 
 Site is a work in progress, so its not that complete
 
