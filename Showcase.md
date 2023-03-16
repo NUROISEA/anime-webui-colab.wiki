@@ -4,8 +4,10 @@ Click `Samples` to see.
 
 >**This page might take a while to load!!**
 
-# **Work In Progress!**
-I'm trying to complete this, hang tight :)
+# **WILL NOT BE UPDATED**
+Editing this one is quite a pain, tbh (file handling and stuff) so I am making a another site that I thik would be a lot better, which you can check out here: https://anime-webui-colab.github.io/showcase/
+
+Site is a work in progress, so its not that complete
 
 <!-- TEMPLATE!!! LINEBREAKS ARE IMPORTANT!!!!!
 <details>
