@@ -20,8 +20,21 @@ You can select 3 different versions of the web UI, `stable`, `latest`, and `ui-r
 
 ## `extensions_version`
 
-It has also 3 options, `stable`, `latest`, `experimental`
+It has 5 options, `none`, `lite`, `stable`, `latest`, and `experimental`
 
-- `stable` and `latest` same description as written above,
+- `none` installs, well, no extensions
+    - using `none` will break the [tunnels](https://github.com/NUROISEA/anime-webui-colab/wiki/Using-different-tunnels) option
+    - use `gradio` (will get fixed, soon™)
 
-- `experimental` will have extensions not in the two above, and I will put here random extensions I find interesting and it might cause problems with the web UI, well it's an *experiment* afterall ;)
+- `lite` only installs extensions that doesn't add extra meaningful features, currently these are the only extensions installed with `lite`:
+    - batchlinks,
+    - image browser,
+    - tagcomplete, and
+    - tunnels
+
+- `stable` and `latest` same description as in the web UI versions, you can find the installed extensions [here](https://github.com/NUROISEA/anime-webui-colab#extensions)
+
+- `experimental` will install everything in the `latest` plus other extensions that I find interesting
+    - things will break! do not shout at me when things caught in fire lol
+    - extensions here are not permanent, will change in random times
+    - testing ground on if i can add more extensions to the `stable` group
