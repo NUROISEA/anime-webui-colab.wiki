@@ -26,13 +26,22 @@ It has 5 options, `none`, `lite`, `stable`, `latest`, and `experimental`
     - using `none` will break the [tunnels](https://github.com/NUROISEA/anime-webui-colab/wiki/Using-different-tunnels) option
     - use `gradio` (will get fixed, soon™)
 
-- `lite` only installs extensions that doesn't add extra meaningful features, currently these are the only extensions installed with `lite`:
-    - batchlinks,
-    - image browser,
-    - tagcomplete, and
-    - tunnels
+- `lite` only installs extensions that doesn't add fancy features, currently these are the only extensions installed with `lite`:
+    - [batchlinks](https://github.com/etherealxx/batchlinks-webui),
+    - [image browser](https://github.com/AlUlkesh/stable-diffusion-webui-images-browser),
+    - [tagcomplete](https://github.com/DominikDoom/a1111-sd-webui-tagcomplete), and
+    - [tunnels](https://github.com/camenduru/sd-webui-tunnels)
 
-- `stable` and `latest` same description as in the web UI versions, you can find the installed extensions [here](https://github.com/NUROISEA/anime-webui-colab#extensions)
+- `stable` installs extensions that doesn't have any major bugs (that I saw anyway) that does along with the stable version of the web UI
+   - you can find the installed extensions [here](https://github.com/NUROISEA/anime-webui-colab#extensions)
+   - installs from my fork of the extensions
+   - you can see all of my extension forks in this [GitHub organization](https://github.com/orgs/anime-webui-colab/repositories?q=ext&type=all&language=&sort=name)
+
+- `latest` installs the same extensions in `stable` but instead of pulling from my fork it fetches the latest possible version
+   - higher chance of bugs
+   - two exceptions:
+       - [aspect-ratio-preset](https://github.com/alemelis/sd-webui-ar): updating will lose my presets
+       - [tunnels](https://github.com/camenduru/sd-webui-tunnels): the [latest version](https://github.com/Bing-su/sd-webui-tunnels) uses python 3.11 syntax and the [fork](https://github.com/camenduru/sd-webui-tunnels) is optimized on their [colabs](https://github.com/camenduru/stable-diffusion-webui-colab)
 
 - `experimental` will install everything in the `latest` plus other extensions that I find interesting
     - things will break! do not shout at me when things caught in fire lol
