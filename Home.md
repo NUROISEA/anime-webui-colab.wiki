@@ -16,6 +16,9 @@ If the link is [[red]], the page doesn't exist yet 😆
   - [[Downloading LoRAs/Embeddings]]
 - Using ControlNet
   - [[Downloading ControlNet Models]]
+- Other models
+  - [[Provide your own models notebook]]
+  - [[Suggesting a new model]]
 - Advanced stuff
   - [[Overriding default launch arguments]]
 
