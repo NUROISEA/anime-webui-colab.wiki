@@ -1,3 +1,21 @@
 Welcome to the anime-webui-colab wiki!
 
-This is empty for now, use look at the sidebar if you want to find something. :)
+If the link is [[red]], the page doesn't exist yet 😆
+
+- [[Getting started]] (a.k.a How to use)
+  - [[Choosing a notebook]]
+    - [[Showcase]]
+  - [[Selecting a model]]
+  - [[First launch web UI settings]] (web UI and extensions version)
+  - [[Saving outputs to Google Drive]]
+  - [[Using different tunnels]]
+    - [[Using ngrok]]
+  - [[Keeping colab tab alive in mobile]]
+  - [[Uploading to temporary file hosts]]
+- Using LoRAs/Embeddings
+  - [[Downloading LoRAs/Embeddings]]
+- Using ControlNet
+  - [[Downloading ControlNet Models]]
+- Advanced stuff
+  - [[Overriding default launch arguments]]
+
