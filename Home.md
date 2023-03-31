@@ -4,7 +4,7 @@ If the link is [[red]], the page doesn't exist yet 😆
 
 - [[Getting started]] (a.k.a How to use)
   - [[Choosing a notebook]]
-    - [[Showcase]]
+    - [[Showcase]] - [new site](https://anime-webui-colab.github.io/showcase/model-list)
   - [[Selecting a model]]
   - [[First launch web UI settings]] (web UI and extensions version)
   - [[Saving outputs to Google Drive]]
