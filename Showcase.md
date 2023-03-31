@@ -15,7 +15,7 @@ Site is a work in progress, so its not that complete, but is actively being comp
 
 ![](https://img.shields.io/github/last-commit/anime-webui-colab/showcase?label=new%20site%20last%20update&style=for-the-badge)
 
-## The old showcase can be seen here:
+The old showcase can be seen here:
 
 Last update: Feb 10, 2023 xd
 
