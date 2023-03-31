@@ -1,13 +1,19 @@
-This would be the page for the models to have a sample images so it might help you pick what model you want to use.
+# 🚨 **[[WILL NOT BE UPDATED]]** 🚨
+Editing this one is quite a pain, tbh (file handling and stuff endless copy paste of `<details>`, ugh) 
 
-Click `Samples` to see.
+so I am making a another site that I think would be a lot better, 
 
->**This page might take a while to load!!**
+which you can check out here: 
 
-# **WILL NOT BE UPDATED**
-Editing this one is quite a pain, tbh (file handling and stuff) so I am making a another site that I think would be a lot better, which you can check out here: https://anime-webui-colab.github.io/showcase/
+👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇
 
-Site is a work in progress, so its not that complete
+# https://anime-webui-colab.github.io/showcase/model-list
+
+☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝
+
+Site is a work in progress, so its not that complete, but is actively being completed on!
+
+# ![GitHub last commit](https://img.shields.io/github/last-commit/anime-webui-colab/showcase?label=new%20site%20last%20update&style=for-the-badge)
 
 <!-- TEMPLATE!!! LINEBREAKS ARE IMPORTANT!!!!!
 <details>
@@ -19,6 +25,13 @@ prompt here
 ```
 </details>
 -->
+
+### The old showcase can be seen here:
+
+Last update: Feb 10, 2023 xd
+
+<details>
+<summary>The rest of the page</summary>
 
 # 7th_Layer  [![Open In Colab][colab-icon]][7thl]
 <details>
@@ -880,6 +893,8 @@ masterpiece, best quality, high quality, absurdres, 1girl, blonde hair, short ha
 Negative prompt: worst quality, low quality, medium quality, deleted, lowres, comic, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, jpeg artifacts, signature, watermark, username, blurry
 Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1745367680, Size: 512x768, Model hash: 6e47d54307, Model: wd-1-4-epoch2-fp16
 ```
+</details>
+
 </details>
 
 <!-- -->
