@@ -5,35 +5,24 @@ so I am making a another site that I think would be a lot better,
 
 which you can check out here: 
 
-👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇👇
+## 👇👇👇
 
 # https://anime-webui-colab.github.io/showcase/model-list
 
-☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝☝
+## ☝☝☝
 
 Site is a work in progress, so its not that complete, but is actively being completed on!
 
-# ![GitHub last commit](https://img.shields.io/github/last-commit/anime-webui-colab/showcase?label=new%20site%20last%20update&style=for-the-badge)
+![](https://img.shields.io/github/last-commit/anime-webui-colab/showcase?label=new%20site%20last%20update&style=for-the-badge)
 
-<!-- TEMPLATE!!! LINEBREAKS ARE IMPORTANT!!!!!
-<details>
-<summary>Samples</summary>
-
-![](images/file.png)
-```
-prompt here
-```
-</details>
--->
-
-### The old showcase can be seen here:
+## The old showcase can be seen here:
 
 Last update: Feb 10, 2023 xd
 
 <details>
 <summary>The rest of the page</summary>
 
-# 7th_Layer  [![Open In Colab][colab-icon]][7thl]
+7th_Layer  [![Open In Colab][colab-icon]][7thl]
 <details>
 <summary>Samples: 7th_anime_v1.1</summary>
 
@@ -136,7 +125,7 @@ Steps: 24, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3629142062, Size: 512x7
 ```
 </details>
 
-# 8528-diffusion  [![Open In Colab][colab-icon]][8528]
+8528-diffusion  [![Open In Colab][colab-icon]][8528]
 <details>
 <summary>Samples</summary>
 
@@ -149,7 +138,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 1953490482, Size: 512x768, Model 
 ```
 </details>
 
-# AnyGape Mix  [![Open In Colab][colab-icon]][agmx]
+AnyGape Mix  [![Open In Colab][colab-icon]][agmx]
 <details>
 <summary>Samples</summary>
 
@@ -162,7 +151,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1994279161, Size: 512x768, Mode
 ```
 </details>
 
-# AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]
+AnimeInOurWorld  [![Open In Colab][colab-icon]][aiow]
 <details>
 <summary>Samples</summary>
 
@@ -179,7 +168,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2047552754, Size: 512x768, Mode
 ```
 </details>
 
-# Anything Mix  [![Open In Colab][colab-icon]][amx]
+Anything Mix  [![Open In Colab][colab-icon]][amx]
 <details>
 <summary>Samples: anything-berry-30</summary>
 
@@ -266,7 +255,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model 
 ```
 </details>
 
-# Anything V3  [![Open In Colab][colab-icon]][av3]
+Anything V3  [![Open In Colab][colab-icon]][av3]
 <details>
 <summary>Samples</summary>
 
@@ -279,7 +268,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2981014326, Size: 512x768, Model 
 ```
 </details>
 
-# Anything "V4"  [![Open In Colab][colab-icon]][av4]
+Anything "V4"  [![Open In Colab][colab-icon]][av4]
 <details>
 <summary>Samples: anything-v4</summary>
 
@@ -304,7 +293,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1934524837, Size: 512x7
 ```
 </details>
 
-# Baka-Diffusion!  [![Open In Colab][colab-icon]][bd]
+Baka-Diffusion!  [![Open In Colab][colab-icon]][bd]
 <details>
 <summary>Samples</summary>
 
@@ -317,7 +306,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 95739234, Size: 512x768
 ```
 </details>
 
-# DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]
+DrBob2142's Mix Models  [![Open In Colab][colab-icon]][dbmx]
 <details>
 <summary>Samples: Docs 50 - 50 V2</summary>
 
@@ -419,7 +408,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4171920943, Size: 512x768, Mode
 ```
 </details>
 
-# Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]
+Eimis Anime Diffusion  [![Open In Colab][colab-icon]][ead]
 <details>
 <summary>Samples</summary>
 
@@ -432,7 +421,7 @@ Steps: 20, Sampler: DPM++ 2S a, CFG scale: 8, Seed: 3134184680, Size: 512x768, M
 ```
 </details>
 
-# Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
+Elysium Anime v1 - v3  [![Open In Colab][colab-icon]][eam]
 <details>
 <summary>Samples: Elysium-Anime-v1</summary>
 
@@ -465,7 +454,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2412873001, Size: 512x7
 ```
 </details>
 
-# Everything  [![Open In Colab][colab-icon]][evry]
+Everything  [![Open In Colab][colab-icon]][evry]
 <details>
 <summary>Samples: Everything V1 A</summary>
 
@@ -498,7 +487,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1049321355, Size: 512x768, Mode
 ```
 </details>
 
-# Evt_V3  [![Open In Colab][colab-icon]][evt3]
+Evt_V3  [![Open In Colab][colab-icon]][evt3]
 <details>
 <summary>Samples</summary>
 
@@ -511,7 +500,7 @@ Steps: 20, Sampler: Euler, CFG scale: 11, Seed: 2996083612, Size: 512x768, Model
 ```
 </details>
 
-# Hentai Diffusion 17 - 19  [![Open In Colab][colab-icon]][hd]
+Hentai Diffusion 17 - 19  [![Open In Colab][colab-icon]][hd]
 <details>
 <summary>Samples: HD17</summary>
 
@@ -544,7 +533,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 11, Seed: 1502071099, Size: 512x768, Mod
 ```
 </details>
 
-# HDDream-G  [![Open In Colab][colab-icon]][hddg]
+HDDream-G  [![Open In Colab][colab-icon]][hddg]
 <details>
 <summary>Samples</summary>
 
@@ -557,7 +546,7 @@ Steps: 20, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 1063791060, Size: 512x
 ```
 </details>
 
-# Ligne Claire Anime  [![Open In Colab][colab-icon]][lca]
+Ligne Claire Anime  [![Open In Colab][colab-icon]][lca]
 <details>
 <summary>Samples</summary>
 
@@ -570,7 +559,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 218129357, Size: 512x768, Model
 ```
 </details>
 
-# Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
+Misobarisic's Playground  [![Open In Colab][colab-icon]][mbp]
 <details>
 <summary>Samples: AnyWolpGyokaiElysium</summary>
 
@@ -636,7 +625,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2465614396, Size: 512x768, Model 
 ```
 </details>
 
-# Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
+Momocha Mix  [![Open In Colab][colab-icon]][mcmx]
 <details>
 <summary>Samples</summary>
 
@@ -649,7 +638,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 3143084997, Size: 512x768, Mode
 ```
 </details>
 
-# Midnight Mixes  [![Open In Colab][colab-icon]][mnmx]
+Midnight Mixes  [![Open In Colab][colab-icon]][mnmx]
 <details>
 <summary>Samples: Midnight Maple</summary>
 
@@ -682,7 +671,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 1104229297, Size: 512x768, Mode
 ```
 </details>
 
-# OpenAnimeJourney  [![Open In Colab][colab-icon]][oaj]
+OpenAnimeJourney  [![Open In Colab][colab-icon]][oaj]
 <details>
 <summary>Samples</summary>
 
@@ -695,7 +684,7 @@ Steps: 20, Sampler: Euler, CFG scale: 7, Seed: 2013212075, Size: 512x768, Model 
 ```
 </details>
 
-# OrangeMixs  [![Open In Colab][colab-icon]][omx]
+OrangeMixs  [![Open In Colab][colab-icon]][omx]
 <details>
 <summary>Samples: AbyssOrangeMix_base</summary>
 
@@ -779,7 +768,7 @@ Steps: 24, Sampler: DPM++ SDE Karras, CFG scale: 7, Seed: 2398778810, Size: 512x
 ```
 </details>
 
-# ProtoThing_200  [![Open In Colab][colab-icon]][p200]
+ProtoThing_200  [![Open In Colab][colab-icon]][p200]
 <details>
 <summary>Samples: AmbrosiaFusion</summary>
 
@@ -802,7 +791,7 @@ Steps: 20, Sampler: DPM++ SDE, CFG scale: 7, Seed: 1533867963, Size: 512x768, Mo
 ```
 </details>
 
-# Pastel Mix   [![Open In Colab][colab-icon]][ptmx]
+Pastel Mix   [![Open In Colab][colab-icon]][ptmx]
 <details>
 <summary>Samples</summary>
 
@@ -815,7 +804,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 650973165, Size: 512x76
 ```
 </details>
 
-# Plat Diffusion [![Open In Colab][colab-icon]][pd13]
+Plat Diffusion [![Open In Colab][colab-icon]][pd13]
 <details>
 <summary>Samples</summary>
 
@@ -827,8 +816,8 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2945537506, Size: 512x7
 ```
 </details>
 
-# Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]
-# Shirayuki Model  [![Open In Colab][colab-icon]][sryk]
+Rasgeath's Self Made Sauce  [![Open In Colab][colab-icon]][rsms]
+Shirayuki Model  [![Open In Colab][colab-icon]][sryk]
 <details>
 <summary>Samples</summary>
 
@@ -841,7 +830,7 @@ Steps: 20, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 4190867766, Size: 512x7
 ```
 </details>
 
-# WaifuAnything  [![Open In Colab][colab-icon]][wany]
+WaifuAnything  [![Open In Colab][colab-icon]][wany]
 <details>
 <summary>Samples</summary>
 
@@ -854,7 +843,7 @@ Steps: 20, Sampler: Euler a, CFG scale: 7, Seed: 2302011147, Size: 512x768, Mode
 ```
 </details>
 
-# Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]
+Waifu Diffusion v1.3 - v1.4  [![Open In Colab][colab-icon]][wd]
 <details>
 <summary>Samples: wd-v1-3-float32</summary>
 
