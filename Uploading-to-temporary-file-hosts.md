@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/120075289/212465435-96b6c20e-9ad9-45a4-8071-1e179c8fb672.png)
+![image](https://user-images.githubusercontent.com/120075289/229348668-ec73cd76-c359-4aa8-aaaf-c48da41b92f0.png)
 
 This colab notebook utilizes uploading to _**temporary**_ file storages if you don't want to copy your generations to your Google Drive or just simply a backup if copying to Google Drive fails.
 
