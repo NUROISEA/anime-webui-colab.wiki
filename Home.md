@@ -6,6 +6,7 @@ If the link is [[red]], the page doesn't exist yet 😆
   - [[Choosing a notebook]]
     - [[Showcase]] - [new site](https://anime-webui-colab.github.io/showcase/model-list)
   - [[Selecting a model]]
+    - [[Selecting ControlNet models]]
   - [[First launch web UI settings]] (web UI and extensions version)
   - [[Saving outputs to Google Drive]]
   - [[Using different tunnels]]
@@ -14,8 +15,6 @@ If the link is [[red]], the page doesn't exist yet 😆
   - [[Uploading to temporary file hosts]]
 - Using LoRAs/Embeddings
   - [[Downloading LoRAs/Embeddings]]
-- Using ControlNet
-  - [[Downloading ControlNet Models]]
 - Other models
   - [[Provide your own models notebook]]
   - [[Suggesting a new model]]
