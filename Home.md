@@ -4,7 +4,7 @@ If the link is [[red]], the page doesn't exist yet 😆
 
 - [[Getting started]] (a.k.a How to use)
   - [[Choosing a notebook]]
-    - [[Showcase]] - [new site](https://anime-webui-colab.github.io/showcase/model-list)
+    - [Showcase](https://anime-webui-colab.github.io/showcase/model-list) (external site)
   - [[Selecting a model]]
     - [[Selecting ControlNet models]]
   - [[First launch web UI settings]] (web UI and extensions version)
