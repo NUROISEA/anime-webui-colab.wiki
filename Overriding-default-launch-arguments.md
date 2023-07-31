@@ -4,13 +4,12 @@
 
 By default, all of the [colab notebooks](https://github.com/NUROISEA/anime-webui-colab#-notebooks) launches the web UI with the following arguments:
 
-  - `--xformers`
+  - `--opt-sdp-attention`
   - `--lowram`
   - `--no-hashing`
   - `--enable-insecure-extension-access`
   - `--no-half-vae`
   - `--disable-safe-unpickle`
-  - `--opt-channelslast`
   - `--gradio-queue`
 
 But if you wish to not use any of those or want to have greater control to the web UI you can enter your own arguments of choice. Do note that there are some arguments you cannot remove/change to not break the colab (I blame myself), these are the ff:
