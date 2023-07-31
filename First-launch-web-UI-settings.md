@@ -10,11 +10,17 @@ Changing those after you have run the cell won't do anything, you have to launch
 
 ## `webui_version`
 
-You can select 3 different versions of the web UI, `stable`, `latest`, and `ui-redesign`.
+You can select 5 different versions of the web UI, `fallback`, `stable`, `latest`, `latest-dev`, and `ui-redesign`.
+
+- `fallback` is the older version of `stable` which predates the first named version of the web UI
+  - you can take a peek of the code in [my fork of the web UI](https://github.com/anime-webui-colab/stable-diffusion-webui/tree/23.03.14)
+  - some extensions *might not work* in the future if choosing this version
 
 - `stable` uses a version I deem to be stable and will not cause any major annoyance/problems;
 
-- `latest` is the version pulled straight out of the [main web UI repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui), you will use the latest changes of the web UI, bugs/problems will have a greater chance of happening since you are literally on the cutting edge of development; and,
+- `latest` is the version pulled straight out of the [main web UI repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui), you will use the latest changes of the web UI,
+
+- `latest-dev` same as above, but is pulled directly from the [dev branch](https://github.com/AUTOMATIC1111/stable-diffusion-webui/tree/dev) of the web UI, bugs/problems will have a greater chance of happening since you are literally on the cutting edge of development; and,
 
 - `ui-redesign` is a [fork of the web UI](https://github.com/anapnoe/stable-diffusion-webui-ux) where the interface is overhauled and built from the ground up, the UI looks really nice but it might have some bugs since you are using the latest version of this one too. (maybe I will create a stable-ui-redesign, idk)
 
@@ -44,6 +50,6 @@ It has 5 options, `none`, `lite`, `stable`, `latest`, and `experimental`
        - [tunnels](https://github.com/camenduru/sd-webui-tunnels): the [latest version](https://github.com/Bing-su/sd-webui-tunnels) uses python 3.11 syntax and the [fork](https://github.com/camenduru/sd-webui-tunnels) is optimized on their [colabs](https://github.com/camenduru/stable-diffusion-webui-colab)
 
 - `experimental` will install everything in the `latest` plus other extensions that I find interesting
-    - things will break! do not shout at me when things caught in fire lol
+    - ***things will break!*** do not shout at me when things caught in fire lol
     - extensions here are not permanent, will change in random times
     - testing ground on if i can add more extensions to the `stable` group
